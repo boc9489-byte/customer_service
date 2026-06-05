@@ -32,4 +32,4 @@ def get_settings() -> Settings:
 settings = get_settings()
 
 if __name__ == "__main__":
-    print(get_settings().app_env)
+    print(get_settings().llm_model)
